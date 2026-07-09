@@ -1,0 +1,29 @@
+# https://goframe.org/docs/web/server-config-file-template
+server:
+  address: ":8000"
+  openapiPath: "/api.json"
+  swaggerPath: "/swagger"
+
+# https://goframe.org/docs/core/glog-config
+logger:
+  level: "all"
+  stdout: true
+
+ds_think_chat_model:
+  api_key: "068f337b-5410-4dff-a884-3e2d49438976"
+  base_url: "https://ark.cn-beijing.volces.com/api/v3"
+  model: "deepseek-v3-1-terminus"
+
+ds_quick_chat_model:
+  api_key: "068f337b-5410-4dff-a884-3e2d49438976"
+  base_url: "https://ark.cn-beijing.volces.com/api/v3"
+  model: "deepseek-v3-1-terminus"
+
+doubao_embedding_model:
+  api_key: "068f337b-5410-4dff-a884-3e2d49438976"
+  base_url: "https://ark.cn-beijing.volces.com/api/v3"
+  model: "doubao-embedding-text-240715"
+
+file_dir: "E:/桌面/SuperBizAgent/internal/ai/cmd/knowledge_cmd/docs"
+
+cls_mcp_url: "https://mcp-api.tencent-cloud.com/sse/ff645d3815e66631"
